@@ -1,12 +1,5 @@
 # Flupauzo
 
-## Du variantoj
-
-- **[Android-apo](android/README.md):** neenreta apo kun staciosercho, kalendaro, ekstremoj kaj templinio. Vidu la apartan priskribon kaj la instrukciojn por konstrui la APK.
-- **Komandlinia varianto:** por uzo en Termux. La sekvaj instrukcioj rilatas al tiu varianto.
-
-## Komandlinia varianto
-
 Flupauzo estas programpako funkcianta neenrete, por prognozi akvonivelojn. Ghi funkcias per komandlinia enigo kadre de la Android-a apo [Termux](https://play.google.com/store/apps/details?id=com.termux). Flupauzo bazighas sur programpako [slackwater](https://github.com/openwatersio/homebrew-tap) de [Open Waters](https://github.com/openwatersio). Ankau slackwater do devas esti instalita.
 
 **La prognozoj estas neoficialaj. Uzi ilin okazas je propra risko.**
@@ -77,9 +70,9 @@ pkg install python
 En la Termux-konzolon enigu unu post la alia jenajn komandojn:
 
 ```
-mkdir -p "$HOME/.local/bin
+mkdir -p "$HOME/.local/bin"
 export PATH="$HOME/.local/bin:$PATH"
-echo 'export PATH="$HOME/.local/bin:$PATH" >> ~/.bashrc
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
 ```
 
 ## Krei programon flupauzo
